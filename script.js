@@ -25,6 +25,6 @@ function textMatch(salem) {
 button.addEventListener("click", () => {
   if (!input.value) return alert("Please input a value");
   result.textContent = textMatch(input.value)
-    ? `${input.value} is a palindrome`
-    : `${input.value} is not a palindrome`;
+    ? `Results: ${input.value} is a palindrome`
+    : `Results: ${input.value} is not a palindrome`;
 });
